@@ -16,8 +16,8 @@ branch always starts from the latest remote main.
 Use a sibling directory with a name based on the current worktree:
 `main-feature-name`. Keep the `main` prefix as the shared base-name convention,
 then convert the requested branch name to a short descriptive suffix, replacing
-slashes with hyphens. For example, branch `feature/add-listener` belongs at
-`main-feature-add-listener`.
+slashes with hyphens. For example, branch `adu/add-listener` belongs at
+`main-add-listener`.
 
 Check for an existing branch or worktree path before creation. If either exists,
 stop and report the conflict rather than overwriting it. Adapt commands when
